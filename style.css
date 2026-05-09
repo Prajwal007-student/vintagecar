@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+    url("vintage.jpg");
+
+    background-size:cover; 
+    background-position:center;
+    overflow:hidden;
+}
+
+.container{
+    width:900px;
+    height:500px;
+    display:flex;
+    border-radius:20px;
+    overflow:hidden;
+
+}
+
+
+
+.left{
+    flex:1;
+    background:rgba(0,0,0,0.55);
+    color:white;
+    padding:60px 40px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.left h1{
+    font-size:48px;
+    margin-bottom:20px;
+    color:#d4af37;
+}
+
+.left p{
+    font-size:18px;
+    line-height:1.6;
+    color:#ddd;
+}
+
+
+
+.right{
+    width:380px;
+    background:rgba(255,255,255,0.12);
+
+    padding:50px 35px;
+    color:white;
+}
+
+.right h2{
+    text-align:center;
+    margin-bottom:35px;
+    font-size:32px;
+    color:#fff;
+}
+
+.input-box{
+    margin-bottom:25px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:8px;
+    font-size:15px;
+    color:#ddd;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+
+    background:rgba(255,255,255,0.15);
+    color:white;
+    font-size:16px;
+}
+
+.input-box input::placeholder{
+    color:#ccc;
+}
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+
+    background:#d4af37;
+    color:black;
+
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#f1c94a;
+    transform:scale(1.02);
+}
+
+.extra{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+    color:#ddd;
+}
+
+.extra a{
+    color:#d4af37;
+    text-decoration:none;
+}
+
+
+@media(max-width:950px){
+
+    .container{
+        width:90%;
+        flex-direction:column;
+        height:auto;
+    }
+
+    .left{
+        padding:40px 30px;
+    }
+
+    .right{
+        width:100%;
+    }
+
+    .left h1{
+        font-size:38px;
+    }
+}
